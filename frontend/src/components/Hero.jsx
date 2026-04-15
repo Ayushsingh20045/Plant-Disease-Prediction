@@ -161,13 +161,14 @@ export default function HomePage(){
           </h1>
 
 
-          <div className="hidden md:flex gap-8 font-medium">
+          <div className="nav-child hidden md:flex gap-8 font-medium ">
 
-            <button onClick={()=>navigate("/")}>Home</button>
-            <button onClick={()=>navigate("/cards")}>Diseases</button>
-            <button onClick={()=>navigate("/upload/potato")}>Upload</button>
+            <button className="nav-btn" onClick={()=>navigate("/")}>Home</button>
+            <button className="navb-btn" onClick={()=>navigate("/cards")}>Diseases</button>
+            <button className="navb-btn " onClick={()=>navigate("/upload/potato")}>Upload</button>
 
           </div>
+
 
 
           <button
@@ -278,12 +279,11 @@ export default function HomePage(){
 
 
               <p className="text-gray-500 mt-2">
-
                 AI powered plant disease detection platform.
-
               </p>
 
             </div>
+            
 
 
 
@@ -319,7 +319,7 @@ export default function HomePage(){
 
               <p className="text-gray-500 mt-2">
 
-                support@plantai.com
+                ayush440896@gmail.com
 
               </p>
 
@@ -342,6 +342,7 @@ export default function HomePage(){
 
 
     </div>
+    
 
   )
 

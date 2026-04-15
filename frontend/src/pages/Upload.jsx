@@ -364,13 +364,14 @@ const Upload = () => {
 
       const res = await axios.post(
 
-        `http://localhost:5000/api/predict/${plant}`,
+        `http://localhost:5000/api/predict/${plant.toLocaleLowerCase()}`,
 
         formData
-
+       
       );
 
       setResult(res.data);
+       console.log(formData)
 
     }
     catch(error){

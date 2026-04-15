@@ -44,7 +44,7 @@ exports.predictDisease = async (req, res) => {
 
   try {
 
-    const plant = req.params.plant;
+    const plant = req.params.plant.toLowerCase();
 
     let endpoint = "";
 
@@ -56,7 +56,7 @@ exports.predictDisease = async (req, res) => {
     const formData = new FormData();
 
     formData.append(
-      "file",   // important
+      "file",
       fs.createReadStream(req.file.path)
     );
 
