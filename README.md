@@ -233,6 +233,6 @@ This project is for educational purposes.
 
 Ayush Singh
 
-GitHub: https://github.com/your-username
+GitHub: https://github.com/Ayushsingh20045
 
 LinkedIn: https://linkedin.com/in/your-profile
