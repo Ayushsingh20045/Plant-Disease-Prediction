@@ -235,4 +235,4 @@ Ayush Singh
 
 GitHub: https://github.com/Ayushsingh20045
 
-LinkedIn: https://linkedin.com/in/your-profile
+LinkedIn: https://www.linkedin.com/feed/
